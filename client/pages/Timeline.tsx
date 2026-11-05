@@ -4,6 +4,7 @@ function Timeline() {
       <div className="timeline">
         <h1>Timeline</h1>
       </div>
+      {/* Loop over database, map out message components */}
     </>
   )
 }
