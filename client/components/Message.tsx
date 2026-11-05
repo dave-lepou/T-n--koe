@@ -1,15 +1,13 @@
 // This is component for a singular message
+import type { MessageData } from '../../models/message'
 
-function Message() {
-  // const { data } = useFruits()
-
+function Message({ messageData }: { message: MessageData }) {
   return (
-    <>
-      <div className="Message">
-        <h1>Message</h1>
-        {/* Grab message data from database */}
-      </div>
-    </>
+    <article className="message">
+      <p>{message.message}</p>
+      <p>{message.author_name}</p>
+      <time>{message.created_at}</time>
+    </article>
   )
 }
 

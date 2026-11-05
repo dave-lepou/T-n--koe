@@ -1,15 +1,25 @@
-import { Outlet } from 'react-router'
+import { Outlet, Link } from 'react-router'
 
 function Home() {
-  // const { data } = useFruits()
-
   return (
     <>
-      <div className="Home">
-        <h1>Homepage</h1>
-      </div>
-      {/* Outlet to show either the Home page or Form page */}
-      <Outlet></Outlet>
+      <header className="Home">
+        <h1>Tēnā koe</h1>
+        <p className="homeTag">say thank you to someone today</p>
+        <nav>
+          <ul>
+            <li>
+              <Link to="/">Home</Link>
+            </li>
+            <li>
+              <Link to="/createMessage">Say Tēnā koe to someone</Link>
+            </li>
+          </ul>
+        </nav>
+      </header>
+      <main>
+        <Outlet />
+      </main>
     </>
   )
 }
