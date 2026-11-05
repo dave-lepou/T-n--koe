@@ -4,7 +4,7 @@ import {
   useQueryClient,
   MutationFunction,
 } from '@tanstack/react-query'
-import { getFruits } from '../apis/fruits.ts'
+import { getFruits } from '../apis/messages.ts'
 
 export function useFruits() {
   const query = useQuery({ queryKey: ['fruits'], queryFn: getFruits })

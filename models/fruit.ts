@@ -1,8 +1,6 @@
-export interface Fruit {
+export interface MessageData {
   id: number
-  name: string
-}
-
-export interface FruitData {
-  name: string
+  message: string
+  author_name: string
+  created_at: string
 }
