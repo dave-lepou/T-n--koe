@@ -1,7 +1,7 @@
 // This is component for a singular message
 import type { MessageData } from '../../models/message'
 
-function Message({ messageData }: { message: MessageData }) {
+function Message({ message }: { message: MessageData }) {
   return (
     <article className="message">
       <p>{message.message}</p>
