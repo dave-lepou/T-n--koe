@@ -4,6 +4,7 @@ function Home() {
   return (
     <>
       <header className="Home">
+        <h1>Tēnā Koe Aotearoa!</h1>
         <p className="homeTag">say thank you to someone today</p>
         <nav>
           <ul>
