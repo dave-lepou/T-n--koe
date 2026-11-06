@@ -1,4 +1,12 @@
+
+
 function FormPage() {
+  const [authorName, setAuthorName] = useState('')
+  const [message, setMessage] = useState('')
+
+  const mutation = useMutation({
+    mutationFn: 
+  })
   return (
     <>
       <div className="FormPage">

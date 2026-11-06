@@ -25,6 +25,8 @@ function Timeline() {
 
   if (isLoading) return <p>Loading messages...</p>
   if (isError) return <p>Could not load messages{error.message}</p>
+  if (messages.length === 0)
+    return <p>No thank-you messages yet. Be the first to share one.</p>
   return (
     <>
       <div className="timeline">
