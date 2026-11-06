@@ -6,7 +6,7 @@ function App() {
   return (
     <>
       <div className="app">
-        <h1>App component</h1>
+        <h1>Tēnā Koe Aotearoa!</h1>
       </div>
       <Home></Home>
     </>
