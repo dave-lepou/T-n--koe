@@ -38,6 +38,9 @@ function FormPage() {
         <button type="submit" disabled={mutation.isPending}>
           {mutation.isPending ? 'Sending...' : 'Submit'}Submit
         </button>
+        {mutation.isError && (
+          <p>Something went wrong: {mutation.error.message}</p>
+        )}
       </form>
     </div>
   )
